@@ -1,0 +1,49 @@
+name: flutter_todo
+description: A beautiful and feature-rich todo list application built with Flutter
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # State management
+  provider: ^6.0.5
+  
+  # Local storage
+  sqflite: ^2.3.0
+  path: ^1.8.3
+  
+  # UI enhancements
+  google_fonts: ^6.1.0
+  flutter_staggered_animations: ^1.1.1
+  
+  # Icons
+  cupertino_icons: ^1.0.2
+  
+  # Utilities
+  intl: ^0.20.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  
+  # Testing dependencies
+  mockito: ^5.4.2
+  build_runner: ^2.4.7
+  integration_test:
+    sdk: flutter
+  sqflite_common_ffi: ^2.3.0
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/icons/
+    - assets/images/
